@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Jiaxu's projects and notes on code, Linux, and practical automation." />
+  <meta name="description" content="Joshua's projects and notes on code, Linux, and practical automation." />
   <meta id="themeColor" name="theme-color" content="#0c0c0b" />
-  <title>Jiaxu — Projects and notes</title>
+  <title>Joshua</title>
   <style>
     :root {
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       --font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Cascadia Code", Menlo, Monaco, Consolas, monospace;
 
       --bg: #0c0c0b;
@@ -61,7 +60,7 @@
       padding: 0;
       background-color: var(--bg);
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: var(--font-mono);
       line-height: 1.65;
       transition: background-color 0.15s ease, color 0.15s ease;
     }
@@ -82,7 +81,7 @@
 
     .container {
       width: 100%;
-      max-width: 640px;
+      max-width: 720px;
       margin: 0 auto;
       padding: 48px 24px 80px;
     }
@@ -205,13 +204,13 @@
     .links-row {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
+      align-items: baseline;
       gap: 8px 18px;
       font-family: var(--font-mono);
       font-size: 13px;
     }
-
     .inline-link {
+      line-height: 1.4;
       color: var(--text-secondary);
       border-bottom: 1px solid var(--border);
       padding-bottom: 1px;
@@ -462,7 +461,7 @@
 
     .panel {
       width: 100%;
-      max-width: 560px;
+      max-width: 600px;
       background: var(--bg);
       border: 1px solid var(--border-strong);
       border-radius: 6px;
@@ -504,7 +503,7 @@
       background: transparent;
       border: none;
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: var(--font-mono);
       font-size: 14px;
       outline: none;
     }
@@ -695,7 +694,7 @@
     <section class="intro" aria-label="Profile bio">
       <div class="identity-row">
         <div class="name-group">
-          <h1 id="profileName">Jiaxu</h1>
+          <h1 id="profileName">Joshua</h1>
           <span class="handle" id="profileHandle">@itsjiaxu</span>
         </div>
         <div class="status-line">
@@ -707,10 +706,10 @@
       <p class="bio" id="profileBio"></p>
 
       <div class="links-row">
-        <a class="inline-link" id="githubLink" href="https://github.com/itsjiaxu" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="inline-link" id="githubLink" href="https://github.com/itsjiaxu" target="_blank" rel="noopener noreferrer">GitHub</a>
         <button type="button" class="inline-link" id="copyEmailBtn">itsjiaxu@gmail.com</button>
-        <a class="inline-link" href="#projects">Projects</a>
-        <a class="inline-link" href="#notes">Notes</a>
+        <!-- <a class="inline-link" href="#projects">Projects</a>
+        <a class="inline-link" href="#notes">Notes</a> -->
         <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite">copied</span>
       </div>
     </section>
@@ -739,7 +738,7 @@
     </section>
 
     <footer>
-      <span>© <span id="footerYear">2026</span> Jiaxu · Code, Linux, and notes.</span>
+      <span>© <span id="footerYear">2026</span> Joshua</span>
       <a class="inline-link" href="#top">Back to top ↑</a>
     </footer>
   </main>
@@ -789,7 +788,7 @@
     };
 
     const SITE_DATA = {
-      name: "Jiaxu",
+      name: "Joshua",
       handle: "@itsjiaxu",
       githubUrl: "https://github.com/itsjiaxu",
       email: "itsjiaxu@gmail.com",
@@ -817,7 +816,7 @@
           slug: "about-me.md",
           title: "About Me",
           paragraphs: [
-            "Hi, I'm Jiaxu. I build small tools and maintain Ansible playbooks for Debian and Ubuntu.",
+            "Hi, I'm Joshua. I build small tools and maintain Ansible playbooks for Debian and Ubuntu.",
             "This page is a single HTML file. My playbooks make routine host setup repeatable, including package installation and optional Docker setup.",
             "I use these notes to keep track of decisions and fixes that I may need again."
           ]
